@@ -1,4 +1,4 @@
-# Gmail Customer Support Agent — AI-Powered Email Triage & Draft Generation
+# Gmail Customer Support Agent - AI-Powered Email Triage & Draft Generation
 
 An AI agent that monitors a business Gmail inbox, identifies genuine customer queries, and drafts professional replies grounded exclusively in company knowledge documents. The agent never sends emails autonomously — every reply is created as a native Gmail draft inside the conversation thread for human review, editing, and sending.
 
