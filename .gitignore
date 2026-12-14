@@ -1,0 +1,34 @@
+# Environment and credentials
+.env
+*.env.local
+*.env.*.local
+credentials.json
+token.json
+*.secret
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+.knowledge_cache/
+*.log

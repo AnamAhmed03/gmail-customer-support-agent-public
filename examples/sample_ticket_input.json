@@ -1,0 +1,12 @@
+{
+  "message_id": "msg_1234567890",
+  "thread_id": "18abc777",
+  "subject": "How do I reset my account password?",
+  "sender": "customer@example.com",
+  "received_at": "2026-06-14T08:30:00Z",
+  "body_plain": "I can't log in to my account and I don't see a \"Forgot Password\" link. Can you help me reset it? I need access urgently for a presentation tomorrow.",
+  "body_html": null,
+  "has_attachments": false,
+  "labels": ["UNREAD", "INBOX"],
+  "existing_drafts": []
+}

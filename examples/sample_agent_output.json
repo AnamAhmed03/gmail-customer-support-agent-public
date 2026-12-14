@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-06-14T09:00:00Z",
+  "thread_id": "18abc777",
+  "classification": "CUSTOMER_QUERY",
+  "priority": "high",
+  "matched_document": "account-recovery-sop.pdf",
+  "matched_document_section": "password_reset_procedure",
+  "action": "draft_reply",
+  "draft_body": "Hi there,\n\nI'm sorry you're having trouble logging in. You can reset your password by visiting our account recovery page at https://company.com/account-recovery and following the prompts.\n\nIf you don't receive the reset email within 15 minutes, please reply to this thread and we'll assist you manually.\n\nBest regards,\nSupport Team",
+  "labels_applied": [
+    "Agent-Processed",
+    "Agent-Drafted"
+  ],
+  "draft_created_in_gmail": true,
+  "email_sent_autonomously": false,
+  "human_review_required": true,
+  "escalation_needed": false,
+  "summary": "Customer query about password reset. Matched account-recovery-sop.pdf. Draft created in Gmail for human review."
+}
